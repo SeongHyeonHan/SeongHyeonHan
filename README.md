@@ -43,12 +43,17 @@
 
 <br>
 
-## 📌 주요 프로젝트
+## 📚 교육 & 실습
+
+| | 교육 및 실습 | 설명 |
+|:---:|---|---|
+| 1 | [Firmware Programming](https://github.com/) | Firmware Programming 실습 |
+| 2 | [Embedded Linux](https://github.com/SeongHyeonHan/Practice_Linux-Embedded) | Embedded Linux 요약 및 실습 |
+
+<br>
+
+## 📌 프로젝트
 
 | | 프로젝트 | 설명 |
 |:---:|---|---|
-| 1 | [프로젝트 이름](https://github.com/GaramSong-95/저장소이름) | 무엇으로 무엇을 만들었는지 한 줄 |
-| 2 | [프로젝트 이름](https://github.com/GaramSong-95/저장소이름) | 무엇으로 무엇을 만들었는지 한 줄 |
-| 3 | [프로젝트 이름](https://github.com/GaramSong-95/저장소이름) | 무엇으로 무엇을 만들었는지 한 줄 |
-| 4 | [프로젝트 이름](https://github.com/GaramSong-95/저장소이름) | 무엇으로 무엇을 만들었는지 한 줄 |
-| 5 | [프로젝트 이름](https://github.com/GaramSong-95/저장소이름) | 무엇으로 무엇을 만들었는지 한 줄 |
+| 1 | [모터제어 실습](https://github.com/SeongHyeonHan/Project_ARM-M4-core-Motor-control) | ARM core M4 Board / STM32보도를 활용한 모터 제어 |
