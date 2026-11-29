@@ -47,7 +47,7 @@
 
 | | 교육 및 실습 | 설명 |
 |:---:|---|---|
-| 1 | [Firmware Programming](https://github.com/) | Firmware Programming 실습 |
+| 1 | [Firmware Programming](https://github.com/SeongHyeonHan/Practice_Firmware-Programming) | Firmware Programming 실습 |
 | 2 | [Embedded Linux](https://github.com/SeongHyeonHan/Practice_Linux-Embedded) | Embedded Linux 요약 및 실습 |
 
 <br>
